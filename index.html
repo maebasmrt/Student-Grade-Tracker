@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Student Grade Tracker — Add courses, track scores, and view your live-calculated GPA average." />
+  <meta name="description"
+    content="Student Grade Tracker — Add courses, track scores, and view your live-calculated GPA average." />
   <title>Student Grade Tracker</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="index.css" />
 </head>
+
 <body>
   <!-- Animated background orbs -->
   <div class="bg-orb bg-orb--1"></div>
@@ -20,16 +23,22 @@
     <!-- Header -->
     <header class="header">
       <div class="header__icon">
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="url(#grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#a78bfa"/><stop offset="100%" style="stop-color:#38bdf8"/></linearGradient></defs>
-          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-          <line x1="8" y1="7" x2="16" y2="7"/>
-          <line x1="8" y1="11" x2="14" y2="11"/>
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="url(#grad)" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#a78bfa" />
+              <stop offset="100%" style="stop-color:#38bdf8" />
+            </linearGradient>
+          </defs>
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          <line x1="8" y1="7" x2="16" y2="7" />
+          <line x1="8" y1="11" x2="14" y2="11" />
         </svg>
       </div>
       <div>
-        <h1 class="header__title">Grade Tracker</h1>
+        <h1 class="header__title">Personal Grade Tracker</h1>
         <p class="header__subtitle">Track your academic performance</p>
       </div>
     </header>
@@ -57,28 +66,19 @@
         <div class="form-row">
           <div class="form-group">
             <label for="course-name" class="form-label">Course Name</label>
-            <input
-              type="text"
-              id="course-name"
-              class="form-input"
-              placeholder="e.g. Mathematics"
-              required
-            />
+            <input type="text" id="course-name" class="form-input" placeholder="e.g. Mathematics" required />
           </div>
           <div class="form-group">
             <label for="course-score" class="form-label">Score (0–100)</label>
-            <input
-              type="number"
-              id="course-score"
-              class="form-input"
-              placeholder="e.g. 85"
-              min="0"
-              max="100"
-              required
-            />
+            <input type="number" id="course-score" class="form-input" placeholder="e.g. 85" min="0" max="100"
+              required />
           </div>
           <button type="submit" class="btn-add" id="btn-add-course">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round">
+              <line x1="12" y1="5" x2="12" y2="19" />
+              <line x1="5" y1="12" x2="19" y2="12" />
+            </svg>
             Add
           </button>
         </div>
@@ -90,7 +90,14 @@
       <div class="list-card__header">
         <h2 class="list-card__title">Your Courses</h2>
         <button class="btn-clear" id="btn-clear-all" title="Clear all courses">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+            <path d="M10 11v6" />
+            <path d="M14 11v6" />
+            <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+          </svg>
           Clear All
         </button>
       </div>
@@ -98,7 +105,14 @@
       <!-- Empty state -->
       <div class="empty-state" id="empty-state">
         <div class="empty-state__icon">
-          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+            stroke-linecap="round" stroke-linejoin="round" opacity="0.35">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="16" y1="13" x2="8" y2="13" />
+            <line x1="16" y1="17" x2="8" y2="17" />
+            <polyline points="10 9 9 9 8 9" />
+          </svg>
         </div>
         <p class="empty-state__text">No courses added yet.</p>
         <p class="empty-state__hint">Add your first course above to get started!</p>
@@ -129,4 +143,5 @@
 
   <script src="app.js"></script>
 </body>
+
 </html>
